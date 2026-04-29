@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="PulseFix iPhone Repair: screens, batteries, charging ports, cameras, diagnostics, and quick quotes.">
+    <title>PulseFix iPhone Repair</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="PulseFix home">
+        <span class="brand-mark">P</span>
+        <span>PulseFix</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#repairs">Repairs</a>
+        <a href="#quote">Quote</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <img class="hero-image" src="assets/repair-hero.png" alt="A technician repairing a smartphone on a clean workbench.">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">iPhone repairs only</p>
+          <h1>Fix your iPhone without the sales pitch.</h1>
+          <p class="hero-copy">
+            Screens, batteries, charging ports, cameras, speakers, and fault finding. Clear quotes,
+            careful work, and no pressure to buy another phone.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#quote">Get a quick quote</a>
+            <a class="button secondary" href="#repairs">View repairs</a>
+          </div>
+          <dl class="trust-strip">
+            <div>
+              <dt>Same-day</dt>
+              <dd>common fixes</dd>
+            </div>
+            <div>
+              <dt>Upfront</dt>
+              <dd>pricing check</dd>
+            </div>
+            <div>
+              <dt>No sales</dt>
+              <dd>repair focused</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="repairs" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">What gets fixed</p>
+          <h2>Built for the repairs people actually need.</h2>
+        </div>
+        <div class="repair-grid">
+          <article class="repair-card">
+            <span class="repair-icon">01</span>
+            <h3>Cracked screen</h3>
+            <p>Front glass, display issues, black spots, ghost touch, and touch not responding.</p>
+          </article>
+          <article class="repair-card">
+            <span class="repair-icon">02</span>
+            <h3>Battery health</h3>
+            <p>Fast draining, random shutdowns, slow charging, swollen batteries, and battery service warnings.</p>
+          </article>
+          <article class="repair-card">
+            <span class="repair-icon">03</span>
+            <h3>Charging port</h3>
+            <p>Loose cables, no charging, dirty ports, microphone problems, and connection faults.</p>
+          </article>
+          <article class="repair-card">
+            <span class="repair-icon">04</span>
+            <h3>Camera and sound</h3>
+            <p>Blurry camera, broken lens glass, speaker distortion, earpiece issues, and silent calls.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="quote" class="quote-section">
+        <div class="quote-copy">
+          <p class="eyebrow">Quick quote</p>
+          <h2>Tell the site what happened.</h2>
+          <p>
+            This gives a starting estimate only. Final price depends on your exact model, part quality,
+            and what is found during diagnosis.
+          </p>
+        </div>
+        <form class="quote-card">
+          <label>
+            iPhone model
+            <select id="model">
+              <option value="standard">iPhone 8 / X / 11 range</option>
+              <option value="newer">iPhone 12 / 13 / 14 range</option>
+              <option value="premium">iPhone 15 / Pro range</option>
+            </select>
+          </label>
+          <label>
+            Problem
+            <select id="repair">
+              <option value="screen">Screen replacement</option>
+              <option value="battery">Battery replacement</option>
+              <option value="port">Charging port repair</option>
+              <option value="camera">Camera or speaker repair</option>
+              <option value="diagnostic">Not sure / diagnostic</option>
+            </select>
+          </label>
+          <output id="estimate">Estimated from R850</output>
+          <a id="whatsapp" class="button primary wide" href="https://wa.me/" target="_blank" rel="noreferrer">Ask on WhatsApp</a>
+        </form>
+      </section>
+
+      <section id="process" class="section process-section">
+        <div class="section-heading">
+          <p class="eyebrow">How it works</p>
+          <h2>Simple, careful, no drama.</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <strong>Check the problem</strong>
+            <span>Send the model and symptoms. Photos help if the screen or camera is damaged.</span>
+          </li>
+          <li>
+            <strong>Confirm the quote</strong>
+            <span>You get a clear estimate before any repair starts.</span>
+          </li>
+          <li>
+            <strong>Repair and test</strong>
+            <span>The part is fitted, then charging, touch, sound, camera, and basics are tested.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="promise-band">
+        <div>
+          <p class="eyebrow">The promise</p>
+          <h2>Repair-first service.</h2>
+        </div>
+        <p>
+          This is not a phone shop pretending to repair. It is for people who want their own iPhone working again:
+          practical advice, honest diagnosis, and parts explained before you spend.
+        </p>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Ready when the phone is not.</h2>
+          <p>Message on WhatsApp with your iPhone model, the problem, and a photo if the damage is visible.</p>
+        </div>
+        <div class="contact-card">
+          <a class="contact-row" href="https://wa.me/27647651644" target="_blank" rel="noreferrer">
+            <span>WhatsApp</span>
+            <strong>+27 64 765 1644</strong>
+          </a>
+          <a class="contact-row" href="mailto:gaogeloblessing@gmail.com">
+            <span>Email</span>
+            <strong>gaogeloblessing@gmail.com</strong>
+          </a>
+          <div class="contact-row">
+            <span>Area</span>
+            <strong>Johannesburg, Parktown</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> PulseFix iPhone Repair. Repairs only. No phone sales.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
